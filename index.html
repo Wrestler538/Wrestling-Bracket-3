@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tournament Bracket</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 20px;
+    }
+
+    .bracket {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      margin-top: 40px;
+    }
+
+    .round {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      gap: 20px;
+    }
+
+    .match {
+      background: #222;
+      padding: 10px;
+      border-radius: 10px;
+      width: 160px;
+    }
+
+    .team {
+      padding: 5px;
+      border-bottom: 1px solid #444;
+    }
+
+    .team:last-child {
+      border-bottom: none;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Tournament Bracket</h1>
+
+  <div class="bracket">
+
+    <!-- Round 1 -->
+    <div class="round">
+      <div class="match">
+        <div class="team">Player 1</div>
+        <div class="team">Player 2</div>
+      </div>
+
+      <div class="match">
+        <div class="team">Player 3</div>
+        <div class="team">Player 4</div>
+      </div>
+
+      <div class="match">
+        <div class="team">Player 5</div>
+        <div class="team">Player 6</div>
+      </div>
+
+      <div class="match">
+        <div class="team">Player 7</div>
+        <div class="team">Player 8</div>
+      </div>
+    </div>
+
+    <!-- Finals -->
+    <div class="round">
+      <div class="match">
+        <div class="team">Winner Match 1</div>
+        <div class="team">Winner Match 2</div>
+      </div>
+
+      <div class="match">
+        <div class="team">Winner Match 3</div>
+        <div class="team">Winner Match 4</div>
+      </div>
+    </div>
+
+    <!-- Championship -->
+    <div class="round">
+      <div class="match">
+        <div class="team">Final Winner 1</div>
+        <div class="team">Final Winner 2</div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
